@@ -1,6 +1,6 @@
 import { Sparkles } from 'lucide-react';
 
-export default function Brand({ name = 'Aura Beauty Studio', inverse = false }) {
+export default function Brand({ name = 'Nubellia Studio', inverse = false }) {
   return (
     <div className="flex items-center gap-3">
       <div className={`flex h-10 w-10 items-center justify-center rounded-2xl ${inverse ? 'bg-white/15 text-white' : 'bg-blush text-rose'}`}>

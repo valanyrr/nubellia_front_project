@@ -25,7 +25,7 @@ export default function Admin() {
   const [appointments, setAppointments] = useState([]);
   const [products, setProducts] = useState([]);
   const [services, setServices] = useState([]);
-  const [settings, setSettings] = useState({ salon_name: 'Aura Beauty Studio', delivery_fee: '80', delivery_coverage: '' });
+  const [settings, setSettings] = useState({ salon_name: 'Nubellia Studio', delivery_fee: '80', delivery_coverage: '' });
   const [loading, setLoading] = useState(true);
   const [notice, setNotice] = useState(null);
   const [search, setSearch] = useState('');

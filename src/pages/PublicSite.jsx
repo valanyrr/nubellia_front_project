@@ -23,7 +23,7 @@ const formatAppointmentDate = (value) => {
 
 export default function PublicSite() {
   const [catalog, setCatalog] = useState({ products: [], services: [] });
-  const [settings, setSettings] = useState({ salon_name: 'Aura Beauty Studio', delivery_fee: '80', delivery_coverage: 'Consulta cobertura de entrega.' });
+  const [settings, setSettings] = useState({ salon_name: 'Nubellia Studio', delivery_fee: '80', delivery_coverage: 'Consulta cobertura de entrega.' });
   const [loading, setLoading] = useState(true);
   const [cart, setCart] = useState([]);
   const [showCart, setShowCart] = useState(false);
