@@ -7,7 +7,8 @@ import Notice from '../components/Notice';
 
 const money = (value) => `L. ${Number(value || 0).toLocaleString('es-HN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const localDate = () => { const now = new Date(); const offset = now.getTimezoneOffset(); return new Date(now.getTime() - offset * 60000).toISOString().slice(0, 10); };
-const productIcon = (category = '') => /maquillaje/i.test(category) ? '💄' : /tratamiento/i.test(category) ? '🧴' : /cabello/i.test(category) ? '🫧' : '✨';
+// const productIcon = (category = '') => /maquillaje/i.test(category) ? '💄' : /tratamiento/i.test(category) ? '🧴' : /cabello/i.test(category) ? '🫧' : '✨';
+const productIcon = (category = '') => '✨';
 const appointmentStatusLabels = { pending: 'Pendiente de confirmación', confirmed: 'Confirmada', completed: 'Atendida', cancelled: 'Cancelada' };
 const appointmentStatusDescriptions = {
   pending: 'Tu solicitud fue recibida. El salón todavía debe confirmar la disponibilidad del horario.',
